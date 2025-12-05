@@ -1,0 +1,6 @@
+[submodule "SERVER_REPO"]
+	path = SERVER_REPO
+	url = https://github.com/oliver819ks/SERVER_REPO.git
+[submodule "APP_REPO"]
+	path = APP_REPO
+	url = https://github.com/oliver819ks/APP_REPO.git
